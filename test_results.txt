@@ -1,0 +1,23 @@
+﻿=== Test 1: Doctor Login ===
+  Token: eyJhbGciOiJIUzI1NiIsInR5cCI6Ik...
+  Role: doctor, Name: Dr. Aarav Patel
+
+=== Test 2: Patient Login ===
+  Token: eyJhbGciOiJIUzI1NiIsInR5cCI6Ik...
+  Role: patient, Name: Aarav Patel
+
+=== Test 3: Admin Login ===
+  Token: eyJhbGciOiJIUzI1NiIsInR5cCI6Ik...
+  Role: admin, Name: Hospital Admin
+
+=== Test 4: Patient /me ===
+  ERROR: {'error': 401, 'detail': '{"detail":"Invalid or expired token"}'}
+
+=== Test 5: Patient's Doctors ===
+  ERROR: {'error': 401, 'detail': '{"detail":"Invalid or expired token"}'}
+
+=== Test 6: Doctor Lists Patients ===
+  ERROR: {'error': 401, 'detail': '{"detail":"Invalid or expired token"}'}
+
+=== Test 7: Admin Summary ===
+  {'error': 401, 'detail': '{"detail":"Invalid or expired token"}'}
